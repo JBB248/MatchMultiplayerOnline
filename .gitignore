@@ -1,0 +1,34 @@
+# Misc
+planning.md
+
+# VSCode
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Rust
+**/target/
+**/*.rs.bk
+
+Cargo.lock.old
+
+# Node / React
+node_modules/
+dist/
+build/
+
+.vite/
+
+*.tsbuildinfo
+
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Env variables / Secrets
+.env
+.env.*
+!.env.example
+!.env.template

@@ -1,6 +1,8 @@
+use crate::game::state::GameState;
+
 use serde::{Deserialize, Serialize};
 
-#[Derive(Serialize, Deserialize)]
+#[derive(Serialize, Deserialize)]
 #[serde(tag="type", content="data")]
 pub enum PlayerAction
 {
@@ -14,7 +16,7 @@ pub enum PlayerAction
     LeaveGame
 }
 
-pub fn processAction(state:&mut GameState, playerID:&String, action:PlayerAction) -> Result<(), String>
+pub fn process_action(state:&mut GameState, player_id:&String, action:PlayerAction) -> Result<(), String>
 {
-    ok(());
+    return Ok(());
 }

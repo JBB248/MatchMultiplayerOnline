@@ -1,3 +1,5 @@
+mod game;
+
 use axum::{
     http::HeaderValue,
     routing::get,
@@ -37,7 +39,7 @@ async fn main()
 
     let listener = tokio::net::TcpListener::bind("127.0.0.1:3000").await.unwrap(); // Opens local server port
 
-    println!("Server running at https://localhost:3000");
+    println!("Server running at http://localhost:3000");
 
     axum::serve(listener, app).await.unwrap();
 }

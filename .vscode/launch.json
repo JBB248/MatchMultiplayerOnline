@@ -5,10 +5,20 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Launch & Debug Server",
+            "name": "Build & Debug Backend (Server)",
             "type": "lldb",
             "request": "launch",
             "program": "${workspaceRoot}/backend/server/target/debug/server.exe",
+            "preLaunchTask": "Build Backend (Server)",
+            "args": [],
+            "cwd": "${workspaceRoot}/backend/server"
+        },
+        {
+            "name": "Build & Debug Backend (Local)",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceRoot}/backend/server/target/debug/local.exe",
+            "preLaunchTask": "Build Backend (Local)",
             "args": [],
             "cwd": "${workspaceRoot}/backend/server"
         }

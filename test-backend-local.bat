@@ -1,3 +1,3 @@
 cd backend/server
-cargo run
+cargo run --bin local 
 pause

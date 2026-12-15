@@ -1,0 +1,33 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Backend (Server)",
+            "type": "shell",
+            "command": "cargo",
+            "options": {
+                "cwd": "backend/server"
+            },
+            "args": [
+                "build",
+                "--features",
+                "server",
+                "--bin",
+                "server"
+            ]
+        },
+        {
+            "label": "Build Backend (Local)",
+            "type": "shell",
+            "command": "cargo",
+            "options": {
+                "cwd": "backend/server"
+            },
+            "args": [
+                "build",
+                "--bin",
+                "local"
+            ]
+        }
+    ]
+}
